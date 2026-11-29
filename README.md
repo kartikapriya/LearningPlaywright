@@ -18,6 +18,7 @@ A hands-on learning repository for JavaScript fundamentals, browser automation, 
 | [`09_chapter_loops/`](09_chapter_loops/) | Loop fundamentals, `for` loops, and practice questions |
 | [`10_chapter_loops_While/`](10_chapter_loops_While/) | `while` loops, loop control with `break`, and practice questions |
 | [`11_chapter_loops_DoWhile/`](11_chapter_loops_DoWhile/) | `do...while` loops and nested-loop practice |
+| [`12_chapter_Arrays/`](12_chapter_Arrays/) | Creating, accessing, updating, searching, iterating, transforming, sorting, slicing, and combining arrays; includes destructuring and practice references |
 
 The chapters are intended to be explored in order. Example files are standalone learning exercises; not every file is a complete application.
 
@@ -61,5 +62,6 @@ LearningPlaywright/
 ├── 08_chapter_UserInput/
 ├── 09_chapter_loops/
 ├── 10_chapter_loops_While/
-└── 11_chapter_loops_DoWhile/
+├── 11_chapter_loops_DoWhile/
+└── 12_chapter_Arrays/
 ```
