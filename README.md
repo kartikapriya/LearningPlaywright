@@ -19,6 +19,9 @@ A hands-on learning repository for JavaScript fundamentals, browser automation, 
 | [`10_chapter_loops_While/`](10_chapter_loops_While/) | `while` loops, loop control with `break`, and practice questions |
 | [`11_chapter_loops_DoWhile/`](11_chapter_loops_DoWhile/) | `do...while` loops and nested-loop practice |
 | [`12_chapter_Arrays/`](12_chapter_Arrays/) | Creating, accessing, updating, searching, iterating, transforming, sorting, slicing, and combining arrays; includes destructuring and practice references |
+| [`13_chapter_Functions/`](13_chapter_Functions/) | Function declarations and expressions, parameters and return values, arrow functions, IIFEs, template literals, and spread arguments |
+| [`14_chapter_Var_Let_Const_Hoisting_TDZ/`](14_chapter_Var_Let_Const_Hoisting_TDZ/) | `var`, `let`, and `const`, hoisting behavior, and the temporal dead zone (TDZ) |
+| [`15_chapter_Function_closure/`](15_chapter_Function_closure/) | Closures and how inner functions retain access to their outer function's scope |
 
 The chapters are intended to be explored in order. Example files are standalone learning exercises; not every file is a complete application.
 
@@ -63,5 +66,8 @@ LearningPlaywright/
 ├── 09_chapter_loops/
 ├── 10_chapter_loops_While/
 ├── 11_chapter_loops_DoWhile/
-└── 12_chapter_Arrays/
+├── 12_chapter_Arrays/
+├── 13_chapter_Functions/
+├── 14_chapter_Var_Let_Const_Hoisting_TDZ/
+└── 15_chapter_Function_closure/
 ```
