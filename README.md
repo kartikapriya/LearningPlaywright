@@ -217,7 +217,7 @@ Examples cover [object properties](17_chapter_JS_Objects/132_Objects.js), [copyi
 
 ## Chapter 18: Multidimensional Arrays and Patterns
 
-Start with [one- and two-dimensional array examples](18_chapter_MultiDimensional_Array/140_MDArrays.js), then explore a [2D array](18_chapter_MultiDimensional_Array/141_2D.js), a [table-style example](18_chapter_MultiDimensional_Array/142_REAL_Exmaple.js), row operations, and triangle/pyramid patterns.
+Start with [one- and two-dimensional array examples](18_chapter_MultiDimensional_Array/140_MDArrays.js), then explore a [2D array](18_chapter_MultiDimensional_Array/141_2D.js), a [table-style example](18_chapter_MultiDimensional_Array/142_REAL_Exmaple.js), row operations, and triangle/pyramid patterns. Try the [pyramid practice exercise](18_chapter_MultiDimensional_Array/practice.js) to practice nested loops, spaces, and star output.
 
 ## Additional Learning Notes
 
