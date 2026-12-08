@@ -29,6 +29,9 @@ A chapter-based learning repository for JavaScript fundamentals, QA practices, a
 - [Chapter 16: Strings](#chapter-16-strings)
 - [Chapter 17: Objects](#chapter-17-objects)
 - [Chapter 18: Multidimensional Arrays and Patterns](#chapter-18-multidimensional-arrays-and-patterns)
+- [Chapter 19: Callbacks](#chapter-19-callbacks)
+- [Chapter 20: Promises](#chapter-20-promises)
+- [Chapter 21: Async and Await](#chapter-21-async-and-await)
 - [Additional Learning Notes](#additional-learning-notes)
 - [Selenium Framework](#selenium-framework)
 
@@ -56,6 +59,9 @@ flowchart TD
     C15 --> C16["16 Strings"]
     C16 --> C17["17 Objects"]
     C17 --> C18["18 Multidimensional Arrays and Patterns"]
+    C18 --> C19["19 Callbacks"]
+    C19 --> C20["20 Promises"]
+    C20 --> C21["21 Async and Await"]
 ```
 
 ## Chapter Summary
@@ -81,6 +87,9 @@ flowchart TD
 | 16 | Strings | [`16_chapter_JS_String/`](16_chapter_JS_String/) | String creation and conversion, indexing, `at()`, and search methods |
 | 17 | Objects | [`17_chapter_JS_Objects/`](17_chapter_JS_Objects/) | Properties, nested objects, references, and shallow/deep copying |
 | 18 | Multidimensional Arrays and Patterns | [`18_chapter_MultiDimensional_Array/`](18_chapter_MultiDimensional_Array/) | 2D arrays, nested iteration, row operations, and console patterns |
+| 19 | Callbacks | [`19_chapter_Callback_Function/`](19_chapter_Callback_Function/) | Callback functions, synchronous and asynchronous callbacks, return values, and callback nesting |
+| 20 | Promises | [`20_chapter_Promise/`](20_chapter_Promise/) | Promise creation, fulfillment/rejection, `finally`, chaining, `Promise.all`, `allSettled`, and `race` |
+| 21 | Async and Await | [`21_chapter_Async_Await/`](21_chapter_Async_Await/) | `async`/`await`, error handling, sequential and parallel work, retry examples, and Playwright test snippets |
 
 ## Project Structure
 
@@ -107,7 +116,10 @@ LearningPlaywright/
 ├── 15_chapter_Function_closure/
 ├── 16_chapter_JS_String/
 ├── 17_chapter_JS_Objects/
-└── 18_chapter_MultiDimensional_Array/
+├── 18_chapter_MultiDimensional_Array/
+├── 19_chapter_Callback_Function/
+├── 20_chapter_Promise/
+└── 21_chapter_Async_Await/
 ```
 
 Each numbered JavaScript folder contains lesson files and, in some chapters, practice exercises or reference images. Open a chapter folder to see its complete lesson list.
@@ -131,7 +143,7 @@ npm install --no-save prompt-sync
 node 08_chapter_UserInput/61_Prompt_sync.js
 ```
 
-DOM examples use browser APIs such as `document` and need to run in a browser page, not directly in Node.js. The repository has Playwright reference notes, but does not currently contain a standalone Playwright test project.
+DOM examples use browser APIs such as `document` and need to run in a browser page, not directly in Node.js. Chapter 21 includes Playwright test snippets, but this repository does not currently have a root Playwright configuration or package manifest; run those snippets from a Playwright project with `@playwright/test` installed.
 
 ### Prompt engineering and QA material
 
@@ -218,6 +230,18 @@ Examples cover [object properties](17_chapter_JS_Objects/132_Objects.js), [copyi
 ## Chapter 18: Multidimensional Arrays and Patterns
 
 Start with [one- and two-dimensional array examples](18_chapter_MultiDimensional_Array/140_MDArrays.js), then explore a [2D array](18_chapter_MultiDimensional_Array/141_2D.js), a [table-style example](18_chapter_MultiDimensional_Array/142_REAL_Exmaple.js), row operations, and triangle/pyramid patterns. Try the [pyramid practice exercise](18_chapter_MultiDimensional_Array/practice.js) to practice nested loops, spaces, and star output.
+
+## Chapter 19: Callbacks
+
+Learn how to [pass a callback to a function](19_chapter_Callback_Function/147_Callback.js), compare [synchronous and asynchronous callbacks](19_chapter_Callback_Function/149_CB_Sync.js), and see how deeply nested callbacks can become difficult to follow in the [callback-hell example](19_chapter_Callback_Function/151_CallBackHell.js). The chapter also includes QA-oriented examples and a reference image.
+
+## Chapter 20: Promises
+
+Start with [creating and handling promises](20_chapter_Promise/155_Promise.js), then explore [`finally`](20_chapter_Promise/156_Promise_Finally.js), [promise chaining](20_chapter_Promise/157_Promise_Improve.js), and the promise combinators [`Promise.all`](20_chapter_Promise/158_Promise.All.js), [`Promise.allSettled`](20_chapter_Promise/159_Promise.Settle.js), and [`Promise.race`](20_chapter_Promise/160_Promise.race.js).
+
+## Chapter 21: Async and Await
+
+The examples introduce [`async` and `await`](21_chapter_Async_Await/162_Async_Await.js), handling rejected promises with [`try`, `catch`, and `finally`](21_chapter_Async_Await/163_AA.js), and sequential versus parallel execution. The chapter also contains retry/interview exercises and [Playwright test snippets](21_chapter_Async_Await/164_Playwright.spec.ts). Those `.spec.ts` files require a Playwright project and `@playwright/test`; no such project configuration is included at the repository root.
 
 ## Additional Learning Notes
 
