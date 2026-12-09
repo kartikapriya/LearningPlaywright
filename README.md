@@ -32,6 +32,8 @@ A chapter-based learning repository for JavaScript fundamentals, QA practices, a
 - [Chapter 19: Callbacks](#chapter-19-callbacks)
 - [Chapter 20: Promises](#chapter-20-promises)
 - [Chapter 21: Async and Await](#chapter-21-async-and-await)
+- [Chapter 22: Export and Import](#chapter-22-export-and-import)
+- [Chapter 23: Classes and Objects](#chapter-23-classes-and-objects)
 - [Additional Learning Notes](#additional-learning-notes)
 - [Selenium Framework](#selenium-framework)
 
@@ -62,6 +64,8 @@ flowchart TD
     C18 --> C19["19 Callbacks"]
     C19 --> C20["20 Promises"]
     C20 --> C21["21 Async and Await"]
+    C21 --> C22["22 Export and Import"]
+    C22 --> C23["23 Classes and Objects"]
 ```
 
 ## Chapter Summary
@@ -90,6 +94,8 @@ flowchart TD
 | 19 | Callbacks | [`19_chapter_Callback_Function/`](19_chapter_Callback_Function/) | Callback functions, synchronous and asynchronous callbacks, return values, and callback nesting |
 | 20 | Promises | [`20_chapter_Promise/`](20_chapter_Promise/) | Promise creation, fulfillment/rejection, `finally`, chaining, `Promise.all`, `allSettled`, and `race` |
 | 21 | Async and Await | [`21_chapter_Async_Await/`](21_chapter_Async_Await/) | `async`/`await`, error handling, sequential and parallel work, retry examples, and Playwright test snippets |
+| 22 | Export and Import | [`22_chapter_Export_Import/`](22_chapter_Export_Import/) | Named exports and imports, aliases, default exports, and shared utility/logger modules |
+| 23 | Classes and Objects | [`23_chpater_Class_Objects/`](23_chpater_Class_Objects/) | Class declarations, constructors, instance properties, methods, and creating objects with `new` |
 
 ## Project Structure
 
@@ -119,7 +125,9 @@ LearningPlaywright/
 ├── 18_chapter_MultiDimensional_Array/
 ├── 19_chapter_Callback_Function/
 ├── 20_chapter_Promise/
-└── 21_chapter_Async_Await/
+├── 21_chapter_Async_Await/
+├── 22_chapter_Export_Import/
+└── 23_chpater_Class_Objects/
 ```
 
 Each numbered JavaScript folder contains lesson files and, in some chapters, practice exercises or reference images. Open a chapter folder to see its complete lesson list.
@@ -144,6 +152,8 @@ node 08_chapter_UserInput/61_Prompt_sync.js
 ```
 
 DOM examples use browser APIs such as `document` and need to run in a browser page, not directly in Node.js. Chapter 21 includes Playwright test snippets, but this repository does not currently have a root Playwright configuration or package manifest; run those snippets from a Playwright project with `@playwright/test` installed.
+
+The export/import lessons use ES module syntax. Since the repository root does not currently declare `"type": "module"` in a `package.json`, configure Node.js for ES modules or run these examples from an ES-module project.
 
 ### Prompt engineering and QA material
 
@@ -242,6 +252,14 @@ Start with [creating and handling promises](20_chapter_Promise/155_Promise.js), 
 ## Chapter 21: Async and Await
 
 The examples introduce [`async` and `await`](21_chapter_Async_Await/162_Async_Await.js), handling rejected promises with [`try`, `catch`, and `finally`](21_chapter_Async_Await/163_AA.js), and sequential versus parallel execution. The chapter also contains retry/interview exercises and [Playwright test snippets](21_chapter_Async_Await/164_Playwright.spec.ts). Those `.spec.ts` files require a Playwright project and `@playwright/test`; no such project configuration is included at the repository root.
+
+## Chapter 22: Export and Import
+
+Explore [named exports and imports](22_chapter_Export_Import/172_IE.js), [import aliases and utility modules](22_chapter_Export_Import/173.js), and [default/named logger exports](22_chapter_Export_Import/174_Logs.js). The folder contains the shared utility and logger modules used by these examples.
+
+## Chapter 23: Classes and Objects
+
+The [class example](23_chpater_Class_Objects/175_Class.js) introduces a `Person` class, private instance fields, a constructor, methods, and creating instances with `new`.
 
 ## Additional Learning Notes
 
