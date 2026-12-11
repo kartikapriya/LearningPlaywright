@@ -34,6 +34,9 @@ A chapter-based learning repository for JavaScript fundamentals, QA practices, a
 - [Chapter 21: Async and Await](#chapter-21-async-and-await)
 - [Chapter 22: Export and Import](#chapter-22-export-and-import)
 - [Chapter 23: Classes and Objects](#chapter-23-classes-and-objects)
+- [Chapter 24: Playwright](#chapter-24-playwright)
+- [Chapter 25: Constructors, Fields, and Static Members](#chapter-25-constructors-fields-and-static-members)
+- [Chapter 26: Encapsulation](#chapter-26-encapsulation)
 - [Additional Learning Notes](#additional-learning-notes)
 - [Selenium Framework](#selenium-framework)
 
@@ -66,6 +69,9 @@ flowchart TD
     C20 --> C21["21 Async and Await"]
     C21 --> C22["22 Export and Import"]
     C22 --> C23["23 Classes and Objects"]
+    C23 --> C24["24 Playwright"]
+    C24 --> C25["25 Constructors and Static Members"]
+    C25 --> C26["26 Encapsulation"]
 ```
 
 ## Chapter Summary
@@ -96,6 +102,9 @@ flowchart TD
 | 21 | Async and Await | [`21_chapter_Async_Await/`](21_chapter_Async_Await/) | `async`/`await`, error handling, sequential and parallel work, retry examples, and Playwright test snippets |
 | 22 | Export and Import | [`22_chapter_Export_Import/`](22_chapter_Export_Import/) | Named exports and imports, aliases, default exports, and shared utility/logger modules |
 | 23 | Classes and Objects | [`23_chpater_Class_Objects/`](23_chpater_Class_Objects/) | Class declarations, constructors, instance properties, methods, and creating objects with `new` |
+| 24 | Playwright | [`24_chapter_Playwright/`](24_chapter_Playwright/) | A standalone Playwright Test project with a config, sample browser tests, and Chromium/Firefox/WebKit projects |
+| 25 | Constructors, Fields, and Static Members | [`25_chapter_constructor/`](25_chapter_constructor/) | Constructors, public and private fields, static members, and applying classes to test automation |
+| 26 | Encapsulation | [`26_chapter_OOPs_Encapsulation/`](26_chapter_OOPs_Encapsulation/) | Private fields, getters/setters, guarded updates, and object encapsulation |
 
 ## Project Structure
 
@@ -127,7 +136,10 @@ LearningPlaywright/
 ├── 20_chapter_Promise/
 ├── 21_chapter_Async_Await/
 ├── 22_chapter_Export_Import/
-└── 23_chpater_Class_Objects/
+├── 23_chpater_Class_Objects/
+├── 24_chapter_Playwright/
+├── 25_chapter_constructor/
+└── 26_chapter_OOPs_Encapsulation/
 ```
 
 Each numbered JavaScript folder contains lesson files and, in some chapters, practice exercises or reference images. Open a chapter folder to see its complete lesson list.
@@ -151,9 +163,22 @@ npm install --no-save prompt-sync
 node 08_chapter_UserInput/61_Prompt_sync.js
 ```
 
-DOM examples use browser APIs such as `document` and need to run in a browser page, not directly in Node.js. Chapter 21 includes Playwright test snippets, but this repository does not currently have a root Playwright configuration or package manifest; run those snippets from a Playwright project with `@playwright/test` installed.
+DOM examples use browser APIs such as `document` and need to run in a browser page, not directly in Node.js. Chapters 21 and 24 include Playwright examples; the runnable Playwright project and its dependencies are in `24_chapter_Playwright/`.
 
 The export/import lessons use ES module syntax. Since the repository root does not currently declare `"type": "module"` in a `package.json`, configure Node.js for ES modules or run these examples from an ES-module project.
+
+### Playwright project
+
+Chapter 24 is a standalone Playwright Test project. Install its dependencies and browser binaries from the project directory:
+
+```sh
+cd 24_chapter_Playwright
+npm ci
+npx playwright install
+npx playwright test
+```
+
+The sample tests navigate to `https://playwright.dev/`. The project config defines Chromium, Firefox, and WebKit runs. Chapter 21's Playwright snippets are learning examples; use the Chapter 24 project when running Playwright tests.
 
 ### Prompt engineering and QA material
 
@@ -260,6 +285,18 @@ Explore [named exports and imports](22_chapter_Export_Import/172_IE.js), [import
 ## Chapter 23: Classes and Objects
 
 The [class example](23_chpater_Class_Objects/175_Class.js) introduces a `Person` class, private instance fields, a constructor, methods, and creating instances with `new`.
+
+## Chapter 24: Playwright
+
+This folder contains a standalone [Playwright Test package](24_chapter_Playwright/package.json), [Playwright configuration](24_chapter_Playwright/playwright.config.ts), and [sample tests](24_chapter_Playwright/tests/example.spec.ts). The sample checks the Playwright documentation page title and its Get started navigation.
+
+## Chapter 25: Constructors, Fields, and Static Members
+
+The lessons cover [constructors](25_chapter_constructor/176_Con.js), interview and practice examples, public/private fields, and [static class members](25_chapter_constructor/183_Static.js). Additional examples connect class design with QA and test automation.
+
+## Chapter 26: Encapsulation
+
+Explore [private fields and controlled access](26_chapter_OOPs_Encapsulation/188_Encapsulation.js), then see how [guarded setters](26_chapter_OOPs_Encapsulation/190_Bank.ecap.js) can enforce rules when changing an object's state.
 
 ## Additional Learning Notes
 
