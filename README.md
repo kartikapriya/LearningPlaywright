@@ -37,6 +37,7 @@ A chapter-based learning repository for JavaScript fundamentals, QA practices, a
 - [Chapter 24: Playwright](#chapter-24-playwright)
 - [Chapter 25: Constructors, Fields, and Static Members](#chapter-25-constructors-fields-and-static-members)
 - [Chapter 26: Encapsulation](#chapter-26-encapsulation)
+- [Chapter 27: Inheritance](#chapter-27-inheritance)
 - [Additional Learning Notes](#additional-learning-notes)
 - [Selenium Framework](#selenium-framework)
 
@@ -72,6 +73,7 @@ flowchart TD
     C23 --> C24["24 Playwright"]
     C24 --> C25["25 Constructors and Static Members"]
     C25 --> C26["26 Encapsulation"]
+    C26 --> C27["27 Inheritance"]
 ```
 
 ## Chapter Summary
@@ -105,6 +107,7 @@ flowchart TD
 | 24 | Playwright | [`24_chapter_Playwright/`](24_chapter_Playwright/) | A standalone Playwright Test project with a config, sample browser tests, and Chromium/Firefox/WebKit projects |
 | 25 | Constructors, Fields, and Static Members | [`25_chapter_constructor/`](25_chapter_constructor/) | Constructors, public and private fields, static members, and applying classes to test automation |
 | 26 | Encapsulation | [`26_chapter_OOPs_Encapsulation/`](26_chapter_OOPs_Encapsulation/) | Private fields, getters/setters, guarded updates, and object encapsulation |
+| 27 | Inheritance | [`27_chapter_OOPs_Inheritance/`](27_chapter_OOPs_Inheritance/) | Single inheritance, `extends`, `super`, overriding methods, and inheritance in QA examples |
 
 ## Project Structure
 
@@ -139,7 +142,8 @@ LearningPlaywright/
 ├── 23_chpater_Class_Objects/
 ├── 24_chapter_Playwright/
 ├── 25_chapter_constructor/
-└── 26_chapter_OOPs_Encapsulation/
+├── 26_chapter_OOPs_Encapsulation/
+└── 27_chapter_OOPs_Inheritance/
 ```
 
 Each numbered JavaScript folder contains lesson files and, in some chapters, practice exercises or reference images. Open a chapter folder to see its complete lesson list.
@@ -276,7 +280,7 @@ Start with [creating and handling promises](20_chapter_Promise/155_Promise.js), 
 
 ## Chapter 21: Async and Await
 
-The examples introduce [`async` and `await`](21_chapter_Async_Await/162_Async_Await.js), handling rejected promises with [`try`, `catch`, and `finally`](21_chapter_Async_Await/163_AA.js), and sequential versus parallel execution. The chapter also contains retry/interview exercises and [Playwright test snippets](21_chapter_Async_Await/164_Playwright.spec.ts). Those `.spec.ts` files require a Playwright project and `@playwright/test`; no such project configuration is included at the repository root.
+The examples introduce [`async` and `await`](21_chapter_Async_Await/162_Async_Await.js), handling rejected promises with [`try`, `catch`, and `finally`](21_chapter_Async_Await/163_AA.js), and sequential versus parallel execution. The chapter also contains retry/interview exercises and [Playwright test snippets](21_chapter_Async_Await/164_Playwright.spec.ts). Run Playwright tests through the separate [Chapter 24 project](24_chapter_Playwright/); its config currently discovers tests inside its own `tests/` folder.
 
 ## Chapter 22: Export and Import
 
@@ -296,7 +300,11 @@ The lessons cover [constructors](25_chapter_constructor/176_Con.js), interview a
 
 ## Chapter 26: Encapsulation
 
-Explore [private fields and controlled access](26_chapter_OOPs_Encapsulation/188_Encapsulation.js), then see how [guarded setters](26_chapter_OOPs_Encapsulation/190_Bank.ecap.js) can enforce rules when changing an object's state.
+Explore [private fields and controlled access](26_chapter_OOPs_Encapsulation/188_Encapsulation.js), then see how [guarded setters](26_chapter_OOPs_Encapsulation/190_Bank.ecap.js) can enforce rules when changing an object's state. Reference images in the folder provide additional visual explanations.
+
+## Chapter 27: Inheritance
+
+The examples begin with [single inheritance](27_chapter_OOPs_Inheritance/01_Single_Inheritance/195_SI.js), then demonstrate extending a page object and calling parent behavior with [`super`](27_chapter_OOPs_Inheritance/01_Single_Inheritance/197_REAL.js). Later lessons cover method overriding and interview questions; inheritance reference images are included in the chapter folder.
 
 ## Additional Learning Notes
 
