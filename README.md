@@ -2,7 +2,7 @@
 
 A hands-on Playwright learning project written in TypeScript. The examples cover
 the test runner, browser contexts, code generation, test annotations, navigation,
-locators, and common login forms.
+locators, saved browser sessions, and custom test reporting.
 
 ## Prerequisites
 
@@ -82,7 +82,9 @@ LearningPlaywright/
 │   ├── 03_Playwright_Codegen/
 │   ├── 04_BCP_Browser_BrowserContext_Page/
 │   ├── 05_Locator_Commands/
-│   └── 06_Playwright_Locators/
+│   ├── 06_Playwright_Locators/
+│   ├── 07_Session_Storage/
+│   └── 08_CustomReporter/
 ├── .gitignore
 ├── package.json
 ├── package-lock.json
@@ -164,6 +166,29 @@ XPath, placeholder, role, and accessible-name examples.
 
 ```bash
 npx playwright test tests/06_Playwright_Locators/ --project=chromium
+```
+
+### 07. Session storage
+
+[tests/07_Session_Storage](tests/07_Session_Storage) demonstrates how to save a
+Wingify login session and reuse it in later tests. `SessionStorage.ts` reads
+`VWO_USER` and `VWO_PASS` from the environment, signs in, and writes
+`user-session.json`. The dashboard tests then load that file with
+`storageState`.
+
+```bash
+npx playwright test tests/07_Session_Storage/ --project=chromium
+```
+
+### 08. Custom reporter and attachments
+
+[tests/08_CustomReporter](tests/08_CustomReporter) contains TTA Cart examples
+that demonstrate test-step attachments. One example captures a screenshot for
+each step and attaches it to the test report; the other enables screenshots,
+video, and trace recording for the test.
+
+```bash
+npx playwright test tests/08_CustomReporter/ --project=chromium
 ```
 
 ## Useful concepts
